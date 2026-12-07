@@ -879,14 +879,14 @@ Comprehensive computer science education covering data structures, algorithms, d
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-- Published release [v1.0.0 - CI/CD pipeline with Tekton](https://github.com/Ahmedbakr78/cicd-tekton-pipeline/releases/tag/v1.0.0) in [Ahmedbakr78/cicd-tekton-pipeline](https://github.com/Ahmedbakr78/cicd-tekton-pipeline)
-- Published release [Retail Sales Analysis v1.0.0](https://github.com/Ahmedbakr78/excel-retail-sales-analysis/releases/tag/v1.0.0) in [Ahmedbakr78/excel-retail-sales-analysis](https://github.com/Ahmedbakr78/excel-retail-sales-analysis)
-- Published release [v1.0.0 - Products Service](https://github.com/Ahmedbakr78/tdd-bdd-product-service/releases/tag/v1.0.0) in [Ahmedbakr78/tdd-bdd-product-service](https://github.com/Ahmedbakr78/tdd-bdd-product-service)
-- Published release [v1.0.0 - Accounts Service](https://github.com/Ahmedbakr78/devops-capstone/releases/tag/v1.0.0) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Forked [ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub](https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub)
-- Published release [Linux App & Data Deleter v1.0.0](https://github.com/Ahmedbakr78/linux-app-deleter/releases/tag/v1.0.0) in [Ahmedbakr78/linux-app-deleter](https://github.com/Ahmedbakr78/linux-app-deleter)
-- Published release [Linux Task Killer v1.0.0](https://github.com/Ahmedbakr78/linux-task-killer/releases/tag/v1.0.0) in [Ahmedbakr78/linux-task-killer](https://github.com/Ahmedbakr78/linux-task-killer)
-- Published release [v1.14.0 — Full DEPI Capstone, Live Pages & 128-Diagram Suite](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.14.0) in [Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline)
+- Opened issue [Create a CD pipeline to automate deployment to Kubernetes](https://github.com/Ahmedbakr78/devops-capstone/issues/11) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Opened issue [Containerize your microservice using Docker](https://github.com/Ahmedbakr78/devops-capstone/issues/9) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Opened issue [Set up the development environment](https://github.com/Ahmedbakr78/devops-capstone/issues/1) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Opened issue [Need the ability to automate continuous integration checks](https://github.com/Ahmedbakr78/devops-capstone/issues/7) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Opened issue [List all accounts in the service](https://github.com/Ahmedbakr78/devops-capstone/issues/4) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Opened issue [Read an account from the service](https://github.com/Ahmedbakr78/devops-capstone/issues/3) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Labeled issue [Improve error handling](https://github.com/Ahmedbakr78/devops-capstone/issues/13) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Labeled issue [Add API documentation](https://github.com/Ahmedbakr78/devops-capstone/issues/12) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
 <!--END_SECTION:activity-->
 
 ---
