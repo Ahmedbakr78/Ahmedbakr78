@@ -879,14 +879,14 @@ Comprehensive computer science education covering data structures, algorithms, d
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-- Opened issue [Create a CD pipeline to automate deployment to Kubernetes](https://github.com/Ahmedbakr78/devops-capstone/issues/11) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Opened issue [Containerize your microservice using Docker](https://github.com/Ahmedbakr78/devops-capstone/issues/9) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Opened issue [Set up the development environment](https://github.com/Ahmedbakr78/devops-capstone/issues/1) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Opened issue [Need the ability to automate continuous integration checks](https://github.com/Ahmedbakr78/devops-capstone/issues/7) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Opened issue [List all accounts in the service](https://github.com/Ahmedbakr78/devops-capstone/issues/4) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Opened issue [Read an account from the service](https://github.com/Ahmedbakr78/devops-capstone/issues/3) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Labeled issue [Improve error handling](https://github.com/Ahmedbakr78/devops-capstone/issues/13) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Labeled issue [Add API documentation](https://github.com/Ahmedbakr78/devops-capstone/issues/12) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Closed issue [Create a CD pipeline to automate deployment to Kubernetes](https://github.com/Ahmedbakr78/devops-capstone/issues/11) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Closed issue [Deploy your Docker image to Kubernetes](https://github.com/Ahmedbakr78/devops-capstone/issues/10) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Closed issue [Containerize your microservice using Docker](https://github.com/Ahmedbakr78/devops-capstone/issues/9) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Closed issue [Need to add security headers and CORS policies](https://github.com/Ahmedbakr78/devops-capstone/issues/8) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Closed issue [Need the ability to automate continuous integration checks](https://github.com/Ahmedbakr78/devops-capstone/issues/7) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Closed issue [Delete an account from the service](https://github.com/Ahmedbakr78/devops-capstone/issues/6) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Closed issue [Update an account in the service](https://github.com/Ahmedbakr78/devops-capstone/issues/5) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Closed issue [List all accounts in the service](https://github.com/Ahmedbakr78/devops-capstone/issues/4) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
 <!--END_SECTION:activity-->
 
 ---
