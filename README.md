@@ -879,6 +879,7 @@ Comprehensive computer science education covering data structures, algorithms, d
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+- Forked [ibm-developer-skills-network/expressBookReviews](https://github.com/ibm-developer-skills-network/expressBookReviews)
 - Closed issue [Create a CD pipeline to automate deployment to Kubernetes](https://github.com/Ahmedbakr78/devops-capstone/issues/11) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
 - Closed issue [Deploy your Docker image to Kubernetes](https://github.com/Ahmedbakr78/devops-capstone/issues/10) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
 - Closed issue [Containerize your microservice using Docker](https://github.com/Ahmedbakr78/devops-capstone/issues/9) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
@@ -886,7 +887,6 @@ Comprehensive computer science education covering data structures, algorithms, d
 - Closed issue [Need the ability to automate continuous integration checks](https://github.com/Ahmedbakr78/devops-capstone/issues/7) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
 - Closed issue [Delete an account from the service](https://github.com/Ahmedbakr78/devops-capstone/issues/6) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
 - Closed issue [Update an account in the service](https://github.com/Ahmedbakr78/devops-capstone/issues/5) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Closed issue [List all accounts in the service](https://github.com/Ahmedbakr78/devops-capstone/issues/4) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
 <!--END_SECTION:activity-->
 
 ---
