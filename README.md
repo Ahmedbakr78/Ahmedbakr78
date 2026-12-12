@@ -879,14 +879,14 @@ Comprehensive computer science education covering data structures, algorithms, d
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-- Forked [ibm-developer-skills-network/expressBookReviews](https://github.com/ibm-developer-skills-network/expressBookReviews)
-- Closed issue [Create a CD pipeline to automate deployment to Kubernetes](https://github.com/Ahmedbakr78/devops-capstone/issues/11) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Closed issue [Deploy your Docker image to Kubernetes](https://github.com/Ahmedbakr78/devops-capstone/issues/10) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Closed issue [Containerize your microservice using Docker](https://github.com/Ahmedbakr78/devops-capstone/issues/9) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Closed issue [Need to add security headers and CORS policies](https://github.com/Ahmedbakr78/devops-capstone/issues/8) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Closed issue [Need the ability to automate continuous integration checks](https://github.com/Ahmedbakr78/devops-capstone/issues/7) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Closed issue [Delete an account from the service](https://github.com/Ahmedbakr78/devops-capstone/issues/6) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
-- Closed issue [Update an account in the service](https://github.com/Ahmedbakr78/devops-capstone/issues/5) in [Ahmedbakr78/devops-capstone](https://github.com/Ahmedbakr78/devops-capstone)
+- Published release [v1.0.0 - Learning Journey Launch](https://github.com/Ahmedbakr78/ahmed-learning-journey/releases/tag/v1.0.0) in [Ahmedbakr78/ahmed-learning-journey](https://github.com/Ahmedbakr78/ahmed-learning-journey)
+- Published release [v1.0.0](https://github.com/Ahmedbakr78/waste-classification/releases/tag/v1.0.0) in [Ahmedbakr78/waste-classification](https://github.com/Ahmedbakr78/waste-classification)
+- Published release [v1.0.0](https://github.com/Ahmedbakr78/tc-pipeline/releases/tag/v1.0.0) in [Ahmedbakr78/tc-pipeline](https://github.com/Ahmedbakr78/tc-pipeline)
+- Published release [v1.0.0](https://github.com/Ahmedbakr78/tax-calculator/releases/tag/v1.0.0) in [Ahmedbakr78/tax-calculator](https://github.com/Ahmedbakr78/tax-calculator)
+- Published release [v1.0.0](https://github.com/Ahmedbakr78/stock-project/releases/tag/v1.0.0) in [Ahmedbakr78/stock-project](https://github.com/Ahmedbakr78/stock-project)
+- Published release [v1.0.0](https://github.com/Ahmedbakr78/sql-data-project/releases/tag/v1.0.0) in [Ahmedbakr78/sql-data-project](https://github.com/Ahmedbakr78/sql-data-project)
+- Published release [v1.0.0](https://github.com/Ahmedbakr78/rdbms/releases/tag/v1.0.0) in [Ahmedbakr78/rdbms](https://github.com/Ahmedbakr78/rdbms)
+- Published release [v1.0.0](https://github.com/Ahmedbakr78/rag-demo/releases/tag/v1.0.0) in [Ahmedbakr78/rag-demo](https://github.com/Ahmedbakr78/rag-demo)
 <!--END_SECTION:activity-->
 
 ---
