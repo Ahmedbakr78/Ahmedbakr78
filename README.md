@@ -919,7 +919,6 @@ Comprehensive computer science education covering data structures, algorithms, d
 |---|---|---|---|
 | [Gam'eya Information Modeling](https://github.com/Ahmedbakr78/gam3eya-information-modeling) | [v1.7.0](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases/tag/v1.7.0) | 2026-12-13 | Ten app views, in-app feature inventory, proof SQL viewer, integrity checks, hardened date checks and a documentation audit |
 | [Web-to-Warehouse Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline) | [v1.14.0](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.14.0) | 2026 | Full DEPI capstone, live Pages and the 128-diagram suite |
-| [Ahmed Learning Journey](https://github.com/Ahmedbakr78/ahmed-learning-journey) | [v1.0.0](https://github.com/Ahmedbakr78/ahmed-learning-journey/releases/tag/v1.0.0) | 2026 | Learning-journey launch |
 | [Linux App Deleter](https://github.com/Ahmedbakr78/linux-app-deleter) | [v1.0.0](https://github.com/Ahmedbakr78/linux-app-deleter/releases/tag/v1.0.0) | 2026 | First release |
 | [Linux Task Killer](https://github.com/Ahmedbakr78/linux-task-killer) | [v1.0.0](https://github.com/Ahmedbakr78/linux-task-killer/releases/tag/v1.0.0) | 2026 | First release |
 
