@@ -880,13 +880,11 @@ Comprehensive computer science education covering data structures, algorithms, d
 
 <!--START_SECTION:activity-->
 - Published release [v1.0.0 - Learning Journey Launch](https://github.com/Ahmedbakr78/ahmed-learning-journey/releases/tag/v1.0.0) in [Ahmedbakr78/ahmed-learning-journey](https://github.com/Ahmedbakr78/ahmed-learning-journey)
-- Published release [v1.0.0](https://github.com/Ahmedbakr78/waste-classification/releases/tag/v1.0.0) in [Ahmedbakr78/waste-classification](https://github.com/Ahmedbakr78/waste-classification)
-- Published release [v1.0.0](https://github.com/Ahmedbakr78/tc-pipeline/releases/tag/v1.0.0) in [Ahmedbakr78/tc-pipeline](https://github.com/Ahmedbakr78/tc-pipeline)
-- Published release [v1.0.0](https://github.com/Ahmedbakr78/tax-calculator/releases/tag/v1.0.0) in [Ahmedbakr78/tax-calculator](https://github.com/Ahmedbakr78/tax-calculator)
-- Published release [v1.0.0](https://github.com/Ahmedbakr78/stock-project/releases/tag/v1.0.0) in [Ahmedbakr78/stock-project](https://github.com/Ahmedbakr78/stock-project)
-- Published release [v1.0.0](https://github.com/Ahmedbakr78/sql-data-project/releases/tag/v1.0.0) in [Ahmedbakr78/sql-data-project](https://github.com/Ahmedbakr78/sql-data-project)
-- Published release [v1.0.0](https://github.com/Ahmedbakr78/rdbms/releases/tag/v1.0.0) in [Ahmedbakr78/rdbms](https://github.com/Ahmedbakr78/rdbms)
-- Published release [v1.0.0](https://github.com/Ahmedbakr78/rag-demo/releases/tag/v1.0.0) in [Ahmedbakr78/rag-demo](https://github.com/Ahmedbakr78/rag-demo)
+- Published release [Linux App & Data Deleter v1.0.0](https://github.com/Ahmedbakr78/linux-app-deleter/releases/tag/v1.0.0) in [Ahmedbakr78/linux-app-deleter](https://github.com/Ahmedbakr78/linux-app-deleter)
+- Published release [Linux Task Killer v1.0.0](https://github.com/Ahmedbakr78/linux-task-killer/releases/tag/v1.0.0) in [Ahmedbakr78/linux-task-killer](https://github.com/Ahmedbakr78/linux-task-killer)
+- Published release [v1.14.0 — Full DEPI Capstone, Live Pages & 128-Diagram Suite](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.14.0) in [Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline)
+- Published release [v1.13.1](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.13.1) in [Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline)
+- Published release [v1.13.0](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.13.0) in [Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline)
 <!--END_SECTION:activity-->
 
 ---
