@@ -30,6 +30,7 @@ Cairo, Egypt · [Ahmedbakr@internet.ru](mailto:Ahmedbakr@internet.ru)
 ![Pull Shark](https://img.shields.io/badge/Pull%20Shark-Unlocked-4C8DFF?style=for-the-badge&logo=github&logoColor=white)
 ![Quickdraw](https://img.shields.io/badge/Quickdraw-Unlocked-EA4335?style=for-the-badge&logo=github&logoColor=white)
 ![Open to Collaborate](https://img.shields.io/badge/Open%20to-Collaborate-22c55e?style=for-the-badge&logo=handshake&logoColor=white)
+![License](https://img.shields.io/badge/License-AGPL--3.0-0e7c6b?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 [![Latest release](https://img.shields.io/github/v/release/Ahmedbakr78/gam3eya-information-modeling?style=for-the-badge&label=latest%20release&color=0e7c6b&logo=github)](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases)
 
 <br/>
@@ -1112,6 +1113,6 @@ Looking for expertise in **Big Data Engineering**, **Cloud Architecture** or **A
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:8A2BE2,100:4C8DFF&height=140&section=footer&animation=twinkling" alt="footer">
 
-<sub>2026 Ahmed Abo Bakr. All rights reserved.</sub>
+<sub>© 2026 Ahmed Abo Bakr · Licensed under <a href="https://github.com/Ahmedbakr78/Ahmedbakr78/blob/main/LICENSE">AGPL-3.0</a></sub>
 
 </div>
