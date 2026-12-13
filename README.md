@@ -962,11 +962,14 @@ Comprehensive computer science education covering data structures, algorithms, d
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-- Published release [Linux App & Data Deleter v1.0.0](https://github.com/Ahmedbakr78/linux-app-deleter/releases/tag/v1.0.0) in [Ahmedbakr78/linux-app-deleter](https://github.com/Ahmedbakr78/linux-app-deleter)
-- Published release [Linux Task Killer v1.0.0](https://github.com/Ahmedbakr78/linux-task-killer/releases/tag/v1.0.0) in [Ahmedbakr78/linux-task-killer](https://github.com/Ahmedbakr78/linux-task-killer)
-- Published release [v1.14.0 — Full DEPI Capstone, Live Pages & 128-Diagram Suite](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.14.0) in [Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline)
-- Published release [v1.13.1](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.13.1) in [Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline)
-- Published release [v1.13.0](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.13.0) in [Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline)
+- Published release [v1.14.0 -- Perfect NiFi + control-room power tools](https://github.com/Ahmedbakr78/wikipedia-big-deletions-pipeline/releases/tag/v1.14.0) in [Ahmedbakr78/wikipedia-big-deletions-pipeline](https://github.com/Ahmedbakr78/wikipedia-big-deletions-pipeline)
+- Published release [v1.7.0 · Ten views, a hardened schema, and a full audit](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases/tag/v1.7.0) in [Ahmedbakr78/gam3eya-information-modeling](https://github.com/Ahmedbakr78/gam3eya-information-modeling)
+- Published release [Folder Clear 2.3.0](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.3.0) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
+- Published release [Folder Clear 2.2.4](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.2.4) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
+- Published release [Folder Clear 2.2.3](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.2.3) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
+- Published release [Folder Clear 2.2.2](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.2.2) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
+- Published release [Folder Clear 2.2.1](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.2.1) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
+- Published release [Folder Clear 2.2.0](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.2.0) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
 <!--END_SECTION:activity-->
 
 ---
