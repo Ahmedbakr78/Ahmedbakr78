@@ -24,16 +24,17 @@ Cairo, Egypt · [Ahmedbakr@internet.ru](mailto:Ahmedbakr@internet.ru)
 <br/>
 
 ![Followers](https://img.shields.io/github/followers/Ahmedbakr78?style=for-the-badge&logo=github&label=Followers&color=8A2BE2)
-![Repositories](https://img.shields.io/badge/Public%20Repositories-22-4C8DFF?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Public%20Repositories-32-4C8DFF?style=for-the-badge&logo=github&logoColor=white)
 ![Certifications](https://img.shields.io/badge/Certifications-26-14B8A6?style=for-the-badge&logo=coursera&logoColor=white)
-![Contributions](https://img.shields.io/badge/Contributions-410-FF6F00?style=for-the-badge&logo=git&logoColor=white)
+![Contributions](https://img.shields.io/badge/Contributions-3,097-FF6F00?style=for-the-badge&logo=git&logoColor=white)
 ![Pull Shark](https://img.shields.io/badge/Pull%20Shark-Unlocked-4C8DFF?style=for-the-badge&logo=github&logoColor=white)
 ![Quickdraw](https://img.shields.io/badge/Quickdraw-Unlocked-EA4335?style=for-the-badge&logo=github&logoColor=white)
 ![Open to Collaborate](https://img.shields.io/badge/Open%20to-Collaborate-22c55e?style=for-the-badge&logo=handshake&logoColor=white)
+[![Latest release](https://img.shields.io/github/v/release/Ahmedbakr78/gam3eya-information-modeling?style=for-the-badge&label=latest%20release&color=0e7c6b&logo=github)](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases)
 
 <br/>
 
-| 26 | 73 | 22 | 410 | 13 | 25 |
+| 26 | 73 | 32 | 3,097 | 17 | 25 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **Certifications** | **Across 8 Domains** | **Public Repositories** | **Contributions** | **Diagrams Below** | **Matrix Bridges** |
 
@@ -49,6 +50,7 @@ Cairo, Egypt · [Ahmedbakr@internet.ru](mailto:Ahmedbakr@internet.ru)
 | [Tech Arsenal](#tech-arsenal) | [Complete Skills Matrix](#complete-skills-matrix) |
 | [What I Do](#what-i-do) | [Experience](#experience) |
 | [Featured Projects](#featured-projects) | [Education](#education) |
+| [Project Spotlight: Gam'eya](#project-spotlight-gameya) | [Latest Releases](#latest-releases) |
 | [Repository Portfolio Map](#repository-portfolio-map) | [Certifications](#certifications) |
 | [Big Data and Data Engineering](#big-data-and-data-engineering) | [Achievements](#achievements) |
 | [AI and Machine Learning](#ai-and-machine-learning) | [Contribution Activity](#contribution-activity) |
@@ -73,6 +75,7 @@ Track record of:
 - Leading international teams across **Egypt, Germany and Russia**
 - Designing secure data environments with RBAC, AES-256 encryption and inference control
 - Delivering systems that power data-driven insights
+- Modeling data at the source -- the **Gam'eya information-modeling project**: 14 relations in 3NF, 100,327 rows, 12 SQL proofs and an offline SQLite ledger app
 - **Top Performer — AI & ML Track, Route Academy**
 - **73 certifications across 8 domains** including Oxford, Google, AWS, UN, IBM and Huawei
 
@@ -215,7 +218,58 @@ MEAN-stack smart tourism platform with live tracking, bilingual UI and 4 role da
 
 Distributed computing, fault tolerance, automated validation and production monitoring
 
+<br/>
+
+### [Gam'eya Information Modeling -- 3NF database + ledger app](https://github.com/Ahmedbakr78/gam3eya-information-modeling)
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-8A2BE2?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![3NF](https://img.shields.io/badge/3NF-0e7c6b?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/Ahmedbakr78/gam3eya-information-modeling?style=flat-square&color=0e7c6b&label=Release)](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases)
+[![Last Commit](https://img.shields.io/github/last-commit/Ahmedbakr78/gam3eya-information-modeling?style=flat-square&color=14B8A6)](https://github.com/Ahmedbakr78/gam3eya-information-modeling)
+
+14 relations in 3NF · 100,327-row SQLite sample · 12 proof queries · 10-view offline ledger app · [live site](https://ahmedbakr78.github.io/gam3eya-information-modeling/)
+
 </div>
+
+---
+
+## Project Spotlight: Gam'eya
+
+[**gam3eya-information-modeling**](https://github.com/Ahmedbakr78/gam3eya-information-modeling) is a complete information-modeling study of the rotating savings circle half of Egypt runs in a notebook: the client's story, the E-R model, two raw forms normalized to 3NF, a runnable SQLite schema, 100,327 rows of deliberately messy sample data, 12 proof queries and an offline ledger app that runs the same database in the browser.
+
+```mermaid
+flowchart LR
+    NB["Notebook<br/>member x month cells"] --> UNF["UNF"]
+    UNF --> N3["3NF<br/>14 relations"]
+    N3 --> DDL["SQLite DDL<br/>keys · checks · 7 triggers · 5 views"]
+    DDL --> SEED["100,327-row seed"]
+    SEED --> DB[("gam3eya.db")]
+    DB --> Q["12 proof queries<br/>6 integrity checks"]
+    DB --> APP["10-view ledger app<br/>SQLite in the browser"]
+    Q --> OUT["saved proof output"]
+```
+
+```mermaid
+flowchart LR
+    U["Organizer"] --> APP["Ledger app<br/>10 views"]
+    APP --> SQL["SQLite in the browser<br/>WebAssembly"]
+    SQL --> IDB[("IndexedDB<br/>the database file")]
+    SQL --> VIEWS["5 reporting views"]
+    VIEWS --> PROOF["Q1-Q4 + integrity checks"]
+    APP --> EXP["Export .sqlite / JSON / CSV"]
+    APP --> IMP["Import .sqlite"]
+```
+
+| Required question | Proof | Headline from the book |
+|---|---|---|
+| Received the pot but not fully paid | Q1 | 3,195 member-circle pairs still owe 2,181,170 EGP |
+| Total owed by each member in each circle | Q2 | 3,878 memberships, including zero and penalty-only balances |
+| Turn order after all swaps | Q3 | 142 swaps; circle 1 has 2<->9 and 5<->11 |
+| Late payments per member | Q4 | 3,391 member-circle rows (1,864 people), 5,753 late + 2,171 overdue |
+
+[**Repository**](https://github.com/Ahmedbakr78/gam3eya-information-modeling) · [**Live site**](https://ahmedbakr78.github.io/gam3eya-information-modeling/) · [**Release v1.7.0**](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases/tag/v1.7.0) · [**Solution document**](https://github.com/Ahmedbakr78/gam3eya-information-modeling/blob/main/docs/01-solution-document.md)
 
 ---
 
@@ -252,8 +306,9 @@ graph TB
         S2["Blockchain Voting System"]
     end
 
-    subgraph DB["Databases"]
+    subgraph DB["Databases and Modeling"]
         D1["Oracle Exam Management"]
+        D2["Gam'eya Information Modeling"]
     end
 
     subgraph HERO["Heros Browser Suite"]
@@ -302,16 +357,30 @@ mindmap
       Blockchain
 ```
 
-### Portfolio Distribution by Domain
+### Showcased Projects by Domain
 
 ```mermaid
-pie showData title Public Repository Portfolio by Domain
+pie showData title Showcased Projects by Domain
     "Heros Browser Suite" : 6
     "AI and Machine Learning" : 6
     "Big Data and Data Engineering" : 5
     "Full-Stack Platforms" : 2
     "Security and Blockchain" : 2
-    "Databases" : 1
+    "Databases and Modeling" : 2
+```
+
+### Public Repositories by Primary Language
+
+```mermaid
+pie showData title All 32 Public Repositories by Primary Language
+    "JavaScript" : 7
+    "TypeScript" : 6
+    "Python" : 5
+    "HTML" : 4
+    "Jupyter Notebook" : 4
+    "Shell" : 4
+    "PL/SQL" : 1
+    "No language" : 1
 ```
 
 ### Skill Focus Map
@@ -820,7 +889,7 @@ Comprehensive computer science education covering data structures, algorithms, d
 | Data Management and Analysis | UNICEF | Mar 2026 | 81OwuZVpOa |
 | AI and Digital Transformation in Government | University of Oxford | Mar 2026 | ca1ewxyi_1773548025382 |
 
-*+4 more certifications across AI, Cloud, Data Engineering and Security.*
+*+5 more certifications across AI, Cloud, Data Engineering and Security.*
 
 ---
 
@@ -837,10 +906,22 @@ Comprehensive computer science education covering data structures, algorithms, d
 
 - **Top Performer** — AI & ML Track, Route Academy
 - **73 certifications** across 8 domains — Oxford, Google, AWS, UN, IBM and Huawei
-- **34 GitHub projects** spanning Big Data, NLP, ML, Security and Full-Stack
+- **32 public repositories** spanning Big Data, NLP, ML, Security, Full-Stack and Information Modeling
 - **Led international teams** across Egypt, Germany and Russia
 - **LinkedIn:** 8,000+ followers · 500+ connections
-- **410 contributions** on GitHub in the last year
+- **3,097 contributions** on GitHub in 2026
+
+---
+
+## Latest Releases
+
+| Project | Release | Date | What changed |
+|---|---|---|---|
+| [Gam'eya Information Modeling](https://github.com/Ahmedbakr78/gam3eya-information-modeling) | [v1.7.0](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases/tag/v1.7.0) | 2026-12-13 | Ten app views, in-app feature inventory, proof SQL viewer, integrity checks, hardened date checks and a documentation audit |
+| [Web-to-Warehouse Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline) | [v1.14.0](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline/releases/tag/v1.14.0) | 2026 | Full DEPI capstone, live Pages and the 128-diagram suite |
+| [Ahmed Learning Journey](https://github.com/Ahmedbakr78/ahmed-learning-journey) | [v1.0.0](https://github.com/Ahmedbakr78/ahmed-learning-journey/releases/tag/v1.0.0) | 2026 | Learning-journey launch |
+| [Linux App Deleter](https://github.com/Ahmedbakr78/linux-app-deleter) | [v1.0.0](https://github.com/Ahmedbakr78/linux-app-deleter/releases/tag/v1.0.0) | 2026 | First release |
+| [Linux Task Killer](https://github.com/Ahmedbakr78/linux-task-killer) | [v1.0.0](https://github.com/Ahmedbakr78/linux-task-killer/releases/tag/v1.0.0) | 2026 | First release |
 
 ---
 
@@ -864,7 +945,7 @@ Comprehensive computer science education covering data structures, algorithms, d
 
 | Metric | Value |
 |---|---|
-| Contributions in the last year | 410 |
+| Contributions in the last year | 3,097 |
 | Pull Requests | 93% |
 | Code Review | 7% |
 
@@ -942,9 +1023,24 @@ gantt
 ![LLMOps](https://img.shields.io/badge/-LLMOps-8A2BE2?style=flat-square)
 ![Computer Vision](https://img.shields.io/badge/-Computer%20Vision-5C3EE8?style=flat-square)
 ![Database Security](https://img.shields.io/badge/-Database%20Security-critical?style=flat-square)
+![Information Modeling](https://img.shields.io/badge/-Information%20Modeling-0e7c6b?style=flat-square)
 ![Browser Extensions](https://img.shields.io/badge/-Browser%20Extensions-4285F4?style=flat-square)
 ![NEVAI](https://img.shields.io/badge/-NEVAI-4C8DFF?style=flat-square)
 ![Full-Stack](https://img.shields.io/badge/-Full--Stack-3178C6?style=flat-square)
+
+---
+
+## Topics I Work In
+
+| Area | Topics |
+|---|---|
+| **Data engineering** | `Spark` `Airflow` `Kafka` `Hadoop` `Flink` `Hive` `ETL/ELT` `Data warehousing` `Delta Lake` `Iceberg` |
+| **Modeling & databases** | `Information modeling` `E-R modeling` `Normalization` `3NF` `SQLite` `PostgreSQL` `SQL Server` `Oracle PL/SQL` `MongoDB` `Redis` |
+| **AI & ML** | `Python` `LLMs` `RAG` `NLP` `Computer vision` `XGBoost` `LangChain` `Hugging Face` `scikit-learn` |
+| **Cloud & systems** | `AWS` `Azure` `Docker` `Kubernetes` `Terraform` `Linux` `GitHub Actions` |
+| **Web & products** | `JavaScript` `TypeScript` `React` `Angular` `FastAPI` `Spring Boot` `Node.js` `Chrome MV3` |
+| **Security & trust** | `RBAC` `AES-256` `Multilevel security` `Inference control` `Blockchain` `Smart contracts` `Privacy-first` |
+| **The domain** | `Gam'eya` `ROSCA` `Rotating savings` `Financial inclusion` `Egypt` |
 
 ---
 
