@@ -22,11 +22,20 @@ jobs:
           import json
           import pathlib
           import re
+          import subprocess
 
           try:
               events = json.load(open("/tmp/events.json"))
           except Exception:
               events = []
+
+          repo_cache = {}
+          def repo_exists(name):
+              if name not in repo_cache:
+                  repo_cache[name] = subprocess.run(
+                      ["gh", "api", "repos/" + name],
+                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+              return repo_cache[name]
 
           lines = []
           for e in events:
@@ -34,6 +43,9 @@ jobs:
                   t = e.get("type", "")
                   repo = e.get("repo", {}).get("name", "")
                   if not repo:
+                      continue
+                  # a renamed or deleted repository must not leave a dead link
+                  if not repo_exists(repo):
                       continue
                   rurl = "https://github.com/" + repo
                   payload = e.get("payload", {}) or {}
