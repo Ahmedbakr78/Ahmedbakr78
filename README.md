@@ -58,6 +58,7 @@ Cairo, Egypt · [Ahmedbakr@internet.ru](mailto:Ahmedbakr@internet.ru)
 | [Security and Blockchain](#security-and-blockchain) | [Languages](#languages) |
 | [Databases](#databases) | [Ask Me About](#ask-me-about) |
 | [Nevai Ecosystem](#nevai-ecosystem--founder-and-builder) | [Beyond the Code](#beyond-the-code) |
+| [Topics I Work In](#topics-i-work-in) | [All Public Repositories](#all-public-repositories) |
 | [Roadmap](#roadmap) | [Let's Work Together](#lets-work-together) |
 
 </details>
@@ -1040,6 +1041,45 @@ gantt
 | **Web & products** | `JavaScript` `TypeScript` `React` `Angular` `FastAPI` `Spring Boot` `Node.js` `Chrome MV3` |
 | **Security & trust** | `RBAC` `AES-256` `Multilevel security` `Inference control` `Blockchain` `Smart contracts` `Privacy-first` |
 | **The domain** | `Gam'eya` `ROSCA` `Rotating savings` `Financial inclusion` `Egypt` |
+
+## All Public Repositories
+
+The complete public inventory (32 repositories), a snapshot from the GitHub API on 2026-12-13. `★` marks a repository with stars; **Live** is the repository homepage when one is set.
+
+| # | Repository | Language | Live | Last push |
+|---:|---|---|---|---|
+| 1 | [5-A-Nevai-Search-Engine](https://github.com/Ahmedbakr78/5-A-Nevai-Search-Engine) | Python | -- | 2026-10-24 |
+| 2 | [5-A-Student-Management-System](https://github.com/Ahmedbakr78/5-A-Student-Management-System) | TypeScript | -- | 2026-10-24 |
+| 3 | [Ahmedbakr78](https://github.com/Ahmedbakr78/Ahmedbakr78) | -- | [site](https://ahmed-abo-bakr.pages.dev) | 2026-12-13 |
+| 4 | [Automated-Multi-Modal-X-Ray-Fracture-Crack-Reporting-System](https://github.com/Ahmedbakr78/Automated-Multi-Modal-X-Ray-Fracture-Crack-Reporting-System) ★ 1 | Jupyter Notebook | -- | 2026-10-24 |
+| 5 | [Data-Security-Secure-Student-Records-Management-System-SRMS-](https://github.com/Ahmedbakr78/Data-Security-Secure-Student-Records-Management-System-SRMS-) | Python | -- | 2026-10-24 |
+| 6 | [data-visualization-SpotifyTrends](https://github.com/Ahmedbakr78/data-visualization-SpotifyTrends) | TypeScript | -- | 2026-10-24 |
+| 7 | [engineer-a-production-grade-end-to-end-Big-Data-pipeline-that-demonstrates-advanced-proficiency](https://github.com/Ahmedbakr78/engineer-a-production-grade-end-to-end-Big-Data-pipeline-that-demonstrates-advanced-proficiency) | Shell | -- | 2026-10-24 |
+| 8 | [folder-clear](https://github.com/Ahmedbakr78/folder-clear) | Python | [site](https://ahmedbakr78.github.io/folder-clear) | 2026-12-13 |
+| 9 | [gam3eya-information-modeling](https://github.com/Ahmedbakr78/gam3eya-information-modeling) | HTML | [site](https://ahmedbakr78.github.io/gam3eya-information-modeling) | 2026-12-13 |
+| 10 | [GitHub-ecosystem-mining-app](https://github.com/Ahmedbakr78/GitHub-ecosystem-mining-app) | Jupyter Notebook | -- | 2026-10-24 |
+| 11 | [GitHub-Repository-Mining--Advanced-Data-Mining-Project](https://github.com/Ahmedbakr78/GitHub-Repository-Mining--Advanced-Data-Mining-Project) | Python | -- | 2026-10-24 |
+| 12 | [Heros_Jupter](https://github.com/Ahmedbakr78/Heros_Jupter) | JavaScript | [site](https://ahmedbakr78.github.io/Heros_Jupter) | 2026-10-24 |
+| 13 | [Heros_Music_Player](https://github.com/Ahmedbakr78/Heros_Music_Player) | JavaScript | [site](https://ahmedbakr78.github.io/Heros_Music_Player) | 2026-10-24 |
+| 14 | [Heros_Note](https://github.com/Ahmedbakr78/Heros_Note) | JavaScript | [site](https://ahmedbakr78.github.io/Heros_Note) | 2026-10-24 |
+| 15 | [Heros_PDF](https://github.com/Ahmedbakr78/Heros_PDF) ★ 2 | JavaScript | [site](https://ahmedbakr78.github.io/Heros_PDF) | 2026-10-24 |
+| 16 | [Heros_Suite](https://github.com/Ahmedbakr78/Heros_Suite) ★ 1 | HTML | [site](https://ahmedbakr78.github.io/Heros_Suite) | 2026-10-24 |
+| 17 | [Heros_Todo](https://github.com/Ahmedbakr78/Heros_Todo) ★ 1 | JavaScript | [site](https://ahmedbakr78.github.io/Heros_Todo) | 2026-10-24 |
+| 18 | [House-Price-Prediction-Customer-Segmentation](https://github.com/Ahmedbakr78/House-Price-Prediction-Customer-Segmentation) | Jupyter Notebook | -- | 2026-10-24 |
+| 19 | [linux-app-deleter](https://github.com/Ahmedbakr78/linux-app-deleter) | Shell | [site](https://ahmedbakr78.github.io/linux-app-deleter) | 2026-11-29 |
+| 20 | [linux-task-killer](https://github.com/Ahmedbakr78/linux-task-killer) | Shell | [site](https://ahmedbakr78.github.io/linux-task-killer) | 2026-11-29 |
+| 21 | [MR---Movie-Analytics-Dashboard-Cinematics-Dashboard-](https://github.com/Ahmedbakr78/MR---Movie-Analytics-Dashboard-Cinematics-Dashboard-) | Jupyter Notebook | -- | 2026-10-24 |
+| 22 | [olympic-medals-studio](https://github.com/Ahmedbakr78/olympic-medals-studio) | HTML | [site](https://ahmedbakr78.github.io/olympic-medals-studio) | 2026-12-13 |
+| 23 | [port-killer](https://github.com/Ahmedbakr78/port-killer) | Shell | [site](https://ahmedbakr78.github.io/port-killer) | 2026-12-12 |
+| 24 | [Portfolio](https://github.com/Ahmedbakr78/Portfolio) ★ 1 | TypeScript | [site](https://ahmed-abo-bakr.pages.dev) | 2026-10-24 |
+| 25 | [secure-blockchain-powered-voting-system-featuring-a-graphical-interface-background-data-auditing](https://github.com/Ahmedbakr78/secure-blockchain-powered-voting-system-featuring-a-graphical-interface-background-data-auditing) | Python | -- | 2026-10-24 |
+| 26 | [Student-Management-System-was-engineered-with-distinct](https://github.com/Ahmedbakr78/Student-Management-System-was-engineered-with-distinct) | TypeScript | -- | 2026-10-24 |
+| 27 | [Tour](https://github.com/Ahmedbakr78/Tour) | TypeScript | -- | 2026-10-24 |
+| 28 | [TourMate](https://github.com/Ahmedbakr78/TourMate) | TypeScript | -- | 2026-10-24 |
+| 29 | [University-Exam-Management-System-Oracle](https://github.com/Ahmedbakr78/University-Exam-Management-System-Oracle) | PLSQL | -- | 2026-10-24 |
+| 30 | [Web-to-Warehouse-Product-Intelligence-Pipeline](https://github.com/Ahmedbakr78/Web-to-Warehouse-Product-Intelligence-Pipeline) | HTML | [site](https://ahmedbakr78.github.io/Web-to-Warehouse-Product-Intelligence-Pipeline) | 2026-12-09 |
+| 31 | [wikipedia-big-deletions-pipeline](https://github.com/Ahmedbakr78/wikipedia-big-deletions-pipeline) | JavaScript | [site](https://ahmedbakr78.github.io/wikipedia-big-deletions-pipeline) | 2026-12-13 |
+| 32 | [xrwvm-fullstack_developer_capstone](https://github.com/Ahmedbakr78/xrwvm-fullstack_developer_capstone) | JavaScript | -- | 2026-12-12 |
 
 ---
 
