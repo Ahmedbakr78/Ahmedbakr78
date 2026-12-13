@@ -294,6 +294,7 @@ graph TB
         M4["X-Ray Fracture Reporting"]
         M5["Movie Analytics Dashboard"]
         M6["Student Management AI"]
+        M7["Student Management - Modular"]
     end
 
     subgraph FS["Full-Stack Platforms"]
@@ -362,7 +363,7 @@ mindmap
 ```mermaid
 pie showData title Showcased Projects by Domain
     "Heros Browser Suite" : 6
-    "AI and Machine Learning" : 6
+    "AI and Machine Learning" : 7
     "Big Data and Data Engineering" : 5
     "Full-Stack Platforms" : 2
     "Security and Blockchain" : 2
