@@ -962,6 +962,7 @@ Comprehensive computer science education covering data structures, algorithms, d
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+- Forked [ibm-developer-skills-network/jbbmo-Introduction-to-Git-and-GitHub](https://github.com/ibm-developer-skills-network/jbbmo-Introduction-to-Git-and-GitHub)
 - Forked [octocat/Spoon-Knife](https://github.com/octocat/Spoon-Knife)
 - Forked [ibm-developer-skills-network/intermediate_webdev_finalproject](https://github.com/ibm-developer-skills-network/intermediate_webdev_finalproject)
 - Published release [v1.8.0 · Power edition: 11 views, 68 features, and the complete documentation set](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases/tag/v1.8.0) in [Ahmedbakr78/gam3eya-information-modeling](https://github.com/Ahmedbakr78/gam3eya-information-modeling)
@@ -969,7 +970,6 @@ Comprehensive computer science education covering data structures, algorithms, d
 - Published release [v1.7.0 · Ten views, a hardened schema, and a full audit](https://github.com/Ahmedbakr78/gam3eya-information-modeling/releases/tag/v1.7.0) in [Ahmedbakr78/gam3eya-information-modeling](https://github.com/Ahmedbakr78/gam3eya-information-modeling)
 - Published release [Folder Clear 2.3.0](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.3.0) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
 - Published release [Folder Clear 2.2.4](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.2.4) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
-- Published release [Folder Clear 2.2.3](https://github.com/Ahmedbakr78/folder-clear/releases/tag/v2.2.3) in [Ahmedbakr78/folder-clear](https://github.com/Ahmedbakr78/folder-clear)
 <!--END_SECTION:activity-->
 
 ---
